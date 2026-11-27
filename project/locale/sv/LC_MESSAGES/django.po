@@ -3,15 +3,14 @@
 # This file is distributed under the same license as the RetroPie package.
 # Daniel Nylander <po@danielnylander.se>, 2025.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: RetroPie-Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-12-23 00:38+0100\n"
-"PO-Revision-Date: 2025-03-05 09:36+0100\n"
-"Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
-"Language-Team: \n"
+"PO-Revision-Date: 2026-11-27 17:00+0100\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish <sv@li.org>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -40,7 +39,7 @@ msgstr "Övervakning"
 
 #: manager_frontend/crumbs.py:14
 msgid "Rom by system"
-msgstr "Rom per system"
+msgstr "ROM per system"
 
 #: manager_frontend/crumbs.py:15
 msgid "{{ system_name }}"
@@ -56,11 +55,11 @@ msgstr "BIOS-fil"
 
 #: manager_frontend/forms/bios.py:98
 msgid "Your file does not seem to be a supported Bios"
-msgstr "Din fil verkar inte vara en Bios som stöds"
+msgstr "Filen verkar inte vara en BIOS-fil som stöds"
 
 #: manager_frontend/forms/bios.py:102
 msgid "Your file does not have a correct MD5 checksum"
-msgstr "Din fil har inte en korrekt MD5-kontrollsumma"
+msgstr "Filen har en ogiltig MD5-kontrollsumma"
 
 #: manager_frontend/forms/config.py:22
 msgid "Content"
@@ -69,15 +68,15 @@ msgstr "Innehåll"
 #: manager_frontend/forms/config.py:23
 #: manager_frontend/templates/manager_frontend/config_form.html:38
 msgid "Backup previous version before saving"
-msgstr "Säkerhetskopiera tidigare version innan du sparar"
+msgstr "Säkerhetskopiera föregående version innan du sparar"
 
 #: manager_frontend/forms/roms.py:60
 msgid "Rom file"
-msgstr "Rom-fil"
+msgstr "ROM-fil"
 
 #: manager_frontend/forms/roms.py:80
 msgid "Your file does not seem to be a valid Rom for this system"
-msgstr "Din fil verkar inte vara en giltig Rom för det här systemet"
+msgstr "Filen verkar inte vara en giltig ROM för det här systemet"
 
 #: manager_frontend/forms/systems.py:32
 msgid "Add a new system"
@@ -101,22 +100,22 @@ msgstr "Totalt"
 
 #: manager_frontend/templates/manager_frontend/bios_list.html:54
 msgid "Upload a bios"
-msgstr "Skicka upp en bios"
+msgstr "Ladda upp en BIOS-fil"
 
 #: manager_frontend/templates/manager_frontend/bios_list.html:82
 msgid ""
 "This is the full list of supported Bios, existing bios you have uploaded "
 "will be decorated and followed with a checkbox"
 msgstr ""
-"Detta är den fullständiga listan över Bios som stöds, befintliga Bios som du "
-"har skickats upp kommer att dekoreras och följas av en kryssruta"
+"Det här är hela listan över BIOS-filer som stöds. Redan uppladdade BIOS-filer "
+"markeras med en kryssruta"
 
 #: manager_frontend/templates/manager_frontend/bios_list.html:85
 #: manager_frontend/templates/manager_frontend/bios_list.html:114
 #: manager_frontend/templates/manager_frontend/rom_list.html:91
 #: manager_frontend/templates/manager_frontend/rom_list.html:112
 msgid "Delete selected files"
-msgstr "Ta bort valda filer"
+msgstr "Ta bort markerade filer"
 
 #: manager_frontend/templates/manager_frontend/bios_list.html:94
 msgid "System"
@@ -158,20 +157,19 @@ msgstr "Läs och redigera <strong>konfigurationsfilen</strong> för Recalbox"
 
 #: manager_frontend/templates/manager_frontend/home.html:26
 msgid "Read the Recalbox <strong>logs</strong>"
-msgstr "Läs Recalbox <strong>loggar</strong>"
+msgstr "Läs Recalbox-<strong>loggar</strong>"
 
 #: manager_frontend/templates/manager_frontend/home.html:32
 msgid "Manage all supported <strong>Bios</strong> files for emulated systems"
-msgstr ""
-"Hantera alla <strong>Bios-filer</strong> som stöds för emulerade system"
+msgstr "Hantera alla <strong>BIOS</strong>-filer som stöds för emulerade system"
 
 #: manager_frontend/templates/manager_frontend/home.html:38
 msgid "Manage <strong>Rom</strong> files for emulated systems"
-msgstr "Hantera <strong>Rom-filer</strong> för emulerade system"
+msgstr "Hantera <strong>ROM</strong>-filer för emulerade system"
 
 #: manager_frontend/templates/manager_frontend/home.html:44
 msgid "Use the <strong>Virtual gamepad</strong>"
-msgstr "Använd den <strong>virtuella gamepaden</strong>"
+msgstr "Använd den <strong>virtuella spelkontrollen</strong>"
 
 #: manager_frontend/templates/manager_frontend/monitoring.html:10
 msgid "CPU"
@@ -214,7 +212,7 @@ msgstr "Enhet"
 
 #: manager_frontend/templates/manager_frontend/monitoring.html:69
 msgid "Mount"
-msgstr "Montera"
+msgstr "Monteringspunkt"
 
 #: manager_frontend/templates/manager_frontend/monitoring.html:70
 msgid "Type"
@@ -238,12 +236,12 @@ msgid ""
 "This system requires one or more <a href=\"%(bios_url)s\">bios</a> file that "
 "are missing from your installation:"
 msgstr ""
-"Det här systemet kräver en eller flera <a href=\"%(bios_url)s\">bios-filer</"
-"a> som saknas i din installation:"
+"Det här systemet kräver en eller flera <a href=\"%(bios_url)s\">BIOS-filer</a> "
+"som saknas i installationen:"
 
 #: manager_frontend/templates/manager_frontend/rom_list.html:64
 msgid "Upload a rom"
-msgstr "Skicka upp ett rom"
+msgstr "Ladda upp en ROM-fil"
 
 #: manager_frontend/templates/manager_frontend/rom_list.html:97
 msgid "Size"
@@ -259,15 +257,15 @@ msgstr "Lägg till"
 
 #: manager_frontend/views/bios.py:90 manager_frontend/views/roms.py:128
 msgid "File has been uploaded: {}"
-msgstr "Filen har skickats upp: {}"
+msgstr "Filen har laddats upp: {}"
 
 #: manager_frontend/views/bios.py:97 manager_frontend/views/roms.py:135
 msgid "Deleted file(s): {}"
-msgstr "Tog bort fil(er): {}"
+msgstr "Borttagna filer: {}"
 
 #: manager_frontend/views/config.py:75
 msgid "File has been backuped then edited"
-msgstr "Filen har säkerhetskopierats och sedan redigerats"
+msgstr "Filen har säkerhetskopierats och redigerats"
 
 #: manager_frontend/views/config.py:77
 msgid "File has been edited"
@@ -319,7 +317,7 @@ msgstr ""
 
 #: templates/skeleton.html:52
 msgid "Roms"
-msgstr "ROMar"
+msgstr "ROM-filer"
 
 #: templates/skeleton.html:55
 msgid "Links"
